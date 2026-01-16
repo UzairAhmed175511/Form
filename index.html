@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+    <body>
+ <form>
+        <h1>Registeration form</h1>
+    <label for="S_name">Student Name</label><br>
+    <input type="text" id="S_name" required size="50">
+<br>
+<br>
+<br>
+
+    <label for="M_no">Mobile no</label><br>
+    <input type="tel" id="M_no" pattern="[0-9]{11}" required>
+
+<br><br><br>
+
+    <label for="email">Email</label><br>
+    <input type="email" id="email" required>
+
+<br><br>
+
+        <label for="F_name">Father Name</label><br>
+    <input type="text" id="F_name" required>
+<br><br>
+
+    <label for="M_name">Mother Name</label><br>
+    <input type="text" id="M_name" required>
+    
+    <br><br>
+    
+    <label for="Course">Select course</label><br>
+    <select  id="Course">
+        <option >`select course</option>
+<option>HTML</option>
+<option>CSS</option>
+<option>JAVA</option>
+<option>JAVASCRIPT</option>
+<option>PYTHON</option>
+
+    </select>
+
+
+
+<br><br><br>
+   <div>
+        <label for="dob">Date Of Birth</label> <br />
+        <input type="date" id="dob" required />
+      </div>
+<br><br><br>
+
+
+    <label for="Gender">Gender</label><br>
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female" required>
+    <label for="female">Female</label><br>
+
+<br><br>
+
+        <label for="Branch">Slect Branch</label><br>
+    <input type="checkbox" id="cse" name="branch" value="cse" required>
+    <label for="cse">CSE</label>
+
+    <input type="checkbox" id="it" name="branch" value="it" required>
+    <lITel for="it">IT</lITel>
+    
+    <input type="checkbox" id="ece" name="branch" value="ece" required>
+    <label for="ece">ECE</label>
+    
+    <input type="checkbox" id="civil" name="branch" value="civil" required>
+    <label for="civil">Civil</label>
+<br>
+
+<br><br>
+
+
+
+       <label for="S_photo">Student Photo</label><br>
+    <input type="file" id="S_photo" required accept=".png, .jpeg" >
+
+<br>
+
+        <label for="address">Address</label><br>
+<textarea id="addreess" rows="5" cols="20" ></textarea>
+
+<br>
+   
+<button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
